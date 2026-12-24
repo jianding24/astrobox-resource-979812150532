@@ -1,0 +1,210 @@
+{
+  "item": {
+    "id": "979812150532",
+    "restype": "watchface",
+    "name": "星野观象志",
+    "description": "翻开一册腕上的观测图志。高山天文台的圆顶、荒漠射电站的天线、极地观测站和火山瞭望塔，藏在四幅细线版画里。\n\n亮屏显示时间、星期、日期、步数和电量。息屏保留时间、星期和日期，地形与观测站以简化线稿呈现。\n\n长按表盘，进入编辑，在「样式」中滑动切换主题并保存。开启设备的息屏显示后，息屏会随主题一起切换。",
+    "preview": [
+      "media/themes.gif",
+      "media/devices.jpg",
+      "media/aod.jpg",
+      "media/use.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/astrobox-cover.jpg",
+    "author": [
+      {
+        "name": "A_WU",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "星野观象志交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=KBiK%2BVDM58VTDj5%2BXlf0a1uFW%2FcQAsYIuOJeFwvf0nbpG8uE84Sw6pRM7XjVVKnY&busi_data=eyJncm91cENvZGUiOiI5MTM1OTUyNzYiLCJ0b2tlbiI6Inh1WEdrdHRmckpTZ1hSUFBsNEs3cnNkVTM1OHNIRWw3QkJJaDJOOUtLS0k5bVI0OE5PZHV2RnZBdFRxWmhtOGUiLCJ1aW4iOiI5MzU0MjA2ODQifQ%3D%3D&data=4hItjYDblOib750xdbPh7b7b5m7ymXQ-kRJ7YwDsTTe-W-gYUm-P6Blz_WJ5eG0Q8OsyshoMTWp6nOf5RUK7QA&svctype=4&tempid=h5_group_info",
+      "icon": "users-three"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-band9-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-band10-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-band10-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-band10-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-band10-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-pro-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-pro-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-rw-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-rw-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-rw-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round466-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round466-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round466-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round466-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round466-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/CelestialAtlas-round480-1.0.0-c5.face",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "四座观测站，支持在系统样式中切换主题，配有对应息屏。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
